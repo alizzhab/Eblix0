@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eblix — Haunted Introduction</title>
+
+  <!-- Horror-style font -->
+  <link href="https://fonts.googleapis.com/css2?family=Nosifer&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --green: #14b866;
+      --black: #000000;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      color: #cde7d8;
+      font-family: 'Montserrat', sans-serif;
+      overflow: hidden;
+      background: linear-gradient(180deg, #000 0%, #06130e 100%);
+    }
+
+    /* scary green side glows */
+    body::before, body::after {
+      content: '';
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 120px;
+      background: radial-gradient(circle, rgba(20,184,102,0.25) 0%, transparent 70%);
+      filter: blur(40px);
+      z-index: 0;
+    }
+    body::before { left: 0; }
+    body::after { right: 0; }
+
+    .center {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      z-index: 1;
+    }
+
+    .card {
+      max-width: 900px;
+      background: rgba(3, 10, 8, 0.65);
+      border-radius: 14px;
+      padding: 2.5rem 2rem;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 0 30px rgba(20, 184, 102, 0.25);
+    }
+
+    .title {
+      font-family: 'Nosifer', cursive;
+      font-size: clamp(3rem, 8vw, 6rem);
+      color: var(--green);
+      text-shadow: 0 0 15px rgba(20,184,102,0.4), 0 0 40px rgba(0,0,0,0.9);
+      margin-bottom: 1rem;
+    }
+
+    .blessing {
+      margin-top: 1.25rem;
+      color: #9ee8c6;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: clamp(0.85rem, 1.8vw, 1rem);
+      text-shadow: 0 0 10px rgba(20,184,102,0.25);
+    }
+
+    .content {
+      margin-top: 1.25rem;
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      line-height: 1.85;
+      color: #cfeedd;
+      text-shadow: 0 1px 1px rgba(0,0,0,0.6);
+      max-width: 800px;
+      margin-inline: auto;
+    }
+  </style>
+</head>
+<body>
+  <main class="center">
+    <section class="card">
+      <h1 class="title">Eblix</h1>
+      <p class="blessing">In the name of God</p>
+      <div class="content">
+        I am Eblix, a person who plays an important role in his own world.<br/>
+        I am Eblix, simple and gullible, yet unbelievable.<br/>
+        You never know what I'm up to.
+      </div>
+    </section>
+  </main>
+</body>
+</html>
